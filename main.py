@@ -1,5 +1,12 @@
 #!/usr/bin/env python3
-"""Write one line of advice for a fresh start."""
+"""Write one line of advice for a fresh start.
+
+The line works because starting over rarely fails on ambition; it stalls
+on the first ordinary morning. Preparing coffee and shoes the night
+before turns tomorrow's first step into something already set up, so
+the person beginning again meets a small kindness from their past self
+instead of another decision to make while motivation is still waking up.
+"""
 
 import os
 from pathlib import Path
